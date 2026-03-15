@@ -2,6 +2,7 @@
   "name": "react-example",
   "private": true,
   "version": "0.0.0",
+  "homepage": "https://github.com/Nethrakaruppuswamy/Tripadvisor_clone.git",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",

@@ -12,7 +12,7 @@ export const Home = () => {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero Section */}
-      <section className="relative h-[500px] flex items-center justify-center overflow-hidden">
+      <section className="relative h-125 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img 
             src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1920&q=80" 
@@ -36,7 +36,7 @@ export const Home = () => {
                 className="w-full py-3 focus:outline-none text-gray-800 font-medium"
               />
             </div>
-            <button className="bg-[#34E0A1] hover:bg-[#2bc98f] text-black font-bold px-8 py-3 rounded-full transition-all">
+            <button className="bg-trip-green hover:bg-[#2bc98f] text-black font-bold px-8 py-3 rounded-full transition-all">
               Search
             </button>
           </div>
@@ -68,7 +68,7 @@ export const Home = () => {
               <h2 className="text-3xl font-black text-gray-900 tracking-tight">Stay somewhere great</h2>
               <p className="text-gray-500 mt-2 font-medium">Top-rated hotels for your next trip</p>
             </div>
-            <Link to="/search?type=hotel" className="text-[#34E0A1] font-bold hover:underline">View all</Link>
+            <Link to="/search?type=hotel" className="text-trip-green font-bold hover:underline">View all</Link>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {featuredHotels.map(place => (
@@ -84,7 +84,7 @@ export const Home = () => {
               <h2 className="text-3xl font-black text-gray-900 tracking-tight">Eat like a local</h2>
               <p className="text-gray-500 mt-2 font-medium">The best restaurants in town</p>
             </div>
-            <Link to="/search?type=restaurant" className="text-[#34E0A1] font-bold hover:underline">View all</Link>
+            <Link to="/search?type=restaurant" className="text-trip-green font-bold hover:underline">View all</Link>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {featuredRestaurants.map(place => (
@@ -100,7 +100,7 @@ export const Home = () => {
               <h2 className="text-3xl font-black text-gray-900 tracking-tight">Unforgettable experiences</h2>
               <p className="text-gray-500 mt-2 font-medium">Must-see attractions and tours</p>
             </div>
-            <Link to="/search?type=attraction" className="text-[#34E0A1] font-bold hover:underline">View all</Link>
+            <Link to="/search?type=attraction" className="text-trip-green font-bold hover:underline">View all</Link>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {featuredAttractions.map(place => (
@@ -178,7 +178,7 @@ export const Home = () => {
           </div>
           <div className="pt-8 border-t border-gray-200 flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="flex items-center space-x-2">
-              <div className="w-6 h-6 bg-[#34E0A1] rounded-full flex items-center justify-center">
+              <div className="w-6 h-6 bg-trip-green rounded-full flex items-center justify-center">
                 <span className="text-black font-bold text-xs">O</span>
               </div>
               <span className="text-xs text-gray-500">© 2024 Tripadvisor LLC All rights reserved.</span>
